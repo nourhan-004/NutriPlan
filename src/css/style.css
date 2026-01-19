@@ -1,0 +1,8 @@
+.loading {
+  display:none
+}
+
+#products-section,
+#foodlog-section{
+  display: none;
+}
